@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+settings.json
+dist/
+build/
+*.spec
+*.zip
